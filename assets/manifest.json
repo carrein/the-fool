@@ -1,0 +1,4106 @@
+{
+ "back_r00c00": {
+  "col": 0,
+  "h": 95,
+  "row": 0,
+  "sha256": "701792e1bdc875eb",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r00c01": {
+  "col": 1,
+  "h": 95,
+  "row": 0,
+  "sha256": "672430dd634fa4b8",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r00c02": {
+  "col": 2,
+  "h": 95,
+  "row": 0,
+  "sha256": "77b1dcc7f774991c",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r00c03": {
+  "col": 3,
+  "h": 95,
+  "row": 0,
+  "sha256": "5e9cdeec7492ab9c",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r00c04": {
+  "col": 4,
+  "h": 95,
+  "row": 0,
+  "sha256": "e04df3b1d7a7c2e1",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r00c05": {
+  "col": 5,
+  "h": 95,
+  "row": 0,
+  "sha256": "3952decda8b657a7",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r00c06": {
+  "col": 6,
+  "h": 95,
+  "row": 0,
+  "sha256": "44cf5140c6f6f9f0",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r01c00": {
+  "col": 0,
+  "h": 95,
+  "row": 1,
+  "sha256": "81177ccebfaadf58",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r01c01": {
+  "col": 1,
+  "h": 95,
+  "row": 1,
+  "sha256": "b520688131a5e675",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r01c02": {
+  "col": 2,
+  "h": 95,
+  "row": 1,
+  "sha256": "96daa36b7b4870f4",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r01c03": {
+  "col": 3,
+  "h": 95,
+  "row": 1,
+  "sha256": "a2e6d9c85c76016c",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r01c04": {
+  "col": 4,
+  "h": 95,
+  "row": 1,
+  "sha256": "4e6974ee1d9948ce",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r01c05": {
+  "col": 5,
+  "h": 95,
+  "row": 1,
+  "sha256": "d9763a598bb0a7e3",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r01c06": {
+  "col": 6,
+  "h": 95,
+  "row": 1,
+  "sha256": "ae35dec743346c21",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r02c00": {
+  "col": 0,
+  "h": 95,
+  "row": 2,
+  "sha256": "706a4634a0ebbdc4",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r02c01": {
+  "col": 1,
+  "h": 95,
+  "row": 2,
+  "sha256": "5f61915ee30fd8fd",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r02c02": {
+  "col": 2,
+  "h": 95,
+  "row": 2,
+  "sha256": "7dfb060cbf6d0526",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r02c03": {
+  "col": 3,
+  "h": 95,
+  "row": 2,
+  "sha256": "ddc1202ad8346c1e",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r02c04": {
+  "col": 4,
+  "h": 95,
+  "row": 2,
+  "sha256": "163554c487902caa",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r02c05": {
+  "col": 5,
+  "h": 95,
+  "row": 2,
+  "sha256": "a422c8e82f81d455",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r02c06": {
+  "col": 6,
+  "h": 95,
+  "row": 2,
+  "sha256": "a5d5fec8010780c0",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r03c00": {
+  "col": 0,
+  "h": 95,
+  "row": 3,
+  "sha256": "aaf788aa31b6a36a",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r03c01": {
+  "col": 1,
+  "h": 95,
+  "row": 3,
+  "sha256": "dc8cc104e159e5bd",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r03c02": {
+  "col": 2,
+  "h": 95,
+  "row": 3,
+  "sha256": "9cd22f2e8407ae14",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r03c03": {
+  "col": 3,
+  "h": 95,
+  "row": 3,
+  "sha256": "63db6434c53aa5ec",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r03c04": {
+  "col": 4,
+  "h": 95,
+  "row": 3,
+  "sha256": "db3ead7d12e02dd0",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r03c05": {
+  "col": 5,
+  "h": 95,
+  "row": 3,
+  "sha256": "adf68a50bf8fc201",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r03c06": {
+  "col": 6,
+  "h": 95,
+  "row": 3,
+  "sha256": "0fa99f168d2e2d8b",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r04c00": {
+  "col": 0,
+  "h": 95,
+  "row": 4,
+  "sha256": "5a08b2e70b66e660",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r04c01": {
+  "col": 1,
+  "h": 95,
+  "row": 4,
+  "sha256": "d31d75daf5698f6f",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r04c02": {
+  "col": 2,
+  "h": 95,
+  "row": 4,
+  "sha256": "bda12c51d3968656",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r04c03": {
+  "col": 3,
+  "h": 95,
+  "row": 4,
+  "sha256": "ebe3fe67d14e07d0",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r04c04": {
+  "col": 4,
+  "h": 95,
+  "row": 4,
+  "sha256": "1cb92b32ec1a8e02",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r04c05": {
+  "col": 5,
+  "h": 95,
+  "row": 4,
+  "sha256": "79b842966081525b",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "back_r04c06": {
+  "col": 6,
+  "h": 95,
+  "row": 4,
+  "sha256": "22c3076239a3d48f",
+  "sheet": "Playing Cards - Card Backs, Enhancers and Seals",
+  "w": 71
+ },
+ "blind_r00": {
+  "col": 0,
+  "h": 34,
+  "row": 0,
+  "sha256": "530c367666880458",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r01": {
+  "col": 0,
+  "h": 34,
+  "row": 1,
+  "sha256": "729671d00d5a782b",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r02": {
+  "col": 0,
+  "h": 34,
+  "row": 2,
+  "sha256": "a8e1e9a21ad7335e",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r03": {
+  "col": 0,
+  "h": 34,
+  "row": 3,
+  "sha256": "2d19fead9e456d44",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r04": {
+  "col": 0,
+  "h": 34,
+  "row": 4,
+  "sha256": "5f5b845c01d46ee6",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r05": {
+  "col": 0,
+  "h": 34,
+  "row": 5,
+  "sha256": "2b6a0acf2d66f344",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r06": {
+  "col": 0,
+  "h": 34,
+  "row": 6,
+  "sha256": "a44f70eab507f83a",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r07": {
+  "col": 0,
+  "h": 34,
+  "row": 7,
+  "sha256": "536a119a5c469cd1",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r08": {
+  "col": 0,
+  "h": 34,
+  "row": 8,
+  "sha256": "f465e667b2845305",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r09": {
+  "col": 0,
+  "h": 34,
+  "row": 9,
+  "sha256": "88c0912f350ffe42",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r10": {
+  "col": 0,
+  "h": 34,
+  "row": 10,
+  "sha256": "07a6364e6c2b3843",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r11": {
+  "col": 0,
+  "h": 34,
+  "row": 11,
+  "sha256": "f23c68fcea7052f9",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r12": {
+  "col": 0,
+  "h": 34,
+  "row": 12,
+  "sha256": "09d2023110903be6",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r13": {
+  "col": 0,
+  "h": 34,
+  "row": 13,
+  "sha256": "16dec5c642c7b265",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r14": {
+  "col": 0,
+  "h": 34,
+  "row": 14,
+  "sha256": "eef43044a993ad49",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r15": {
+  "col": 0,
+  "h": 34,
+  "row": 15,
+  "sha256": "496b6c59a5c9c25e",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r16": {
+  "col": 0,
+  "h": 34,
+  "row": 16,
+  "sha256": "3d4b9e4ec61d1eb7",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r17": {
+  "col": 0,
+  "h": 34,
+  "row": 17,
+  "sha256": "9dc8b43680e02209",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r18": {
+  "col": 0,
+  "h": 34,
+  "row": 18,
+  "sha256": "c5f02304f02381f1",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r19": {
+  "col": 0,
+  "h": 34,
+  "row": 19,
+  "sha256": "468c8a8402f556e5",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r20": {
+  "col": 0,
+  "h": 34,
+  "row": 20,
+  "sha256": "f46b07b169afc7d0",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r21": {
+  "col": 0,
+  "h": 34,
+  "row": 21,
+  "sha256": "882e0ebf9a50356e",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r22": {
+  "col": 0,
+  "h": 34,
+  "row": 22,
+  "sha256": "2ec5d3deb753f394",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r23": {
+  "col": 0,
+  "h": 34,
+  "row": 23,
+  "sha256": "5673e148c31baa13",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r24": {
+  "col": 0,
+  "h": 34,
+  "row": 24,
+  "sha256": "32125e978a0b9345",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r25": {
+  "col": 0,
+  "h": 34,
+  "row": 25,
+  "sha256": "f8ad87225cda2876",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r26": {
+  "col": 0,
+  "h": 34,
+  "row": 26,
+  "sha256": "e6a7ebd5153fe5e8",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r27": {
+  "col": 0,
+  "h": 34,
+  "row": 27,
+  "sha256": "6b9aacd2eb977522",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r28": {
+  "col": 0,
+  "h": 34,
+  "row": 28,
+  "sha256": "8d975db07baf62fd",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r29": {
+  "col": 0,
+  "h": 34,
+  "row": 29,
+  "sha256": "2df662b96778e9f5",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "blind_r30": {
+  "col": 0,
+  "h": 34,
+  "row": 30,
+  "sha256": "4a8cee7e693409da",
+  "sheet": "Blinds - Blind Chips",
+  "w": 34
+ },
+ "booster_r00c00": {
+  "col": 0,
+  "h": 95,
+  "row": 0,
+  "sha256": "3a26d93de07fa53d",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r00c01": {
+  "col": 1,
+  "h": 95,
+  "row": 0,
+  "sha256": "d41ce8b1621282ef",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r00c02": {
+  "col": 2,
+  "h": 95,
+  "row": 0,
+  "sha256": "c2bc649ab39de058",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r00c03": {
+  "col": 3,
+  "h": 95,
+  "row": 0,
+  "sha256": "ea8406813cb07f97",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r01c00": {
+  "col": 0,
+  "h": 95,
+  "row": 1,
+  "sha256": "fb09e84848dce113",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r01c01": {
+  "col": 1,
+  "h": 95,
+  "row": 1,
+  "sha256": "add611dbbafa7411",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r01c02": {
+  "col": 2,
+  "h": 95,
+  "row": 1,
+  "sha256": "eed08565a6e88c37",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r01c03": {
+  "col": 3,
+  "h": 95,
+  "row": 1,
+  "sha256": "cded3d137047af87",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r02c00": {
+  "col": 0,
+  "h": 95,
+  "row": 2,
+  "sha256": "11193c80c6c0d6f7",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r02c01": {
+  "col": 1,
+  "h": 95,
+  "row": 2,
+  "sha256": "821ec722180caf8a",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r02c02": {
+  "col": 2,
+  "h": 95,
+  "row": 2,
+  "sha256": "9f24e68474430afd",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r02c03": {
+  "col": 3,
+  "h": 95,
+  "row": 2,
+  "sha256": "7b0f0026e177c861",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r03c00": {
+  "col": 0,
+  "h": 95,
+  "row": 3,
+  "sha256": "ae7af814078f6b28",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r03c01": {
+  "col": 1,
+  "h": 95,
+  "row": 3,
+  "sha256": "1d2b72584c1b064b",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r03c02": {
+  "col": 2,
+  "h": 95,
+  "row": 3,
+  "sha256": "9e5096448560114c",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r03c03": {
+  "col": 3,
+  "h": 95,
+  "row": 3,
+  "sha256": "bb1b3d5f09a5f965",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r04c00": {
+  "col": 0,
+  "h": 95,
+  "row": 4,
+  "sha256": "d9d6107c3f1970a7",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r04c01": {
+  "col": 1,
+  "h": 95,
+  "row": 4,
+  "sha256": "e3299c7b2ee187cc",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r04c02": {
+  "col": 2,
+  "h": 95,
+  "row": 4,
+  "sha256": "d057f2a929b08bee",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r04c03": {
+  "col": 3,
+  "h": 95,
+  "row": 4,
+  "sha256": "cde4e94268282a4e",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r05c00": {
+  "col": 0,
+  "h": 95,
+  "row": 5,
+  "sha256": "b8f24febb645837a",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r06c00": {
+  "col": 0,
+  "h": 95,
+  "row": 6,
+  "sha256": "df536928555a70b9",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r06c01": {
+  "col": 1,
+  "h": 95,
+  "row": 6,
+  "sha256": "a3f47cbc2021c380",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r06c02": {
+  "col": 2,
+  "h": 95,
+  "row": 6,
+  "sha256": "7c98db7f8f9ce40a",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r06c03": {
+  "col": 3,
+  "h": 95,
+  "row": 6,
+  "sha256": "c4262ca7637aa4eb",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r07c00": {
+  "col": 0,
+  "h": 95,
+  "row": 7,
+  "sha256": "9ed7be8087d3a229",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r07c01": {
+  "col": 1,
+  "h": 95,
+  "row": 7,
+  "sha256": "0d9a2a34ad3d4b16",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r07c02": {
+  "col": 2,
+  "h": 95,
+  "row": 7,
+  "sha256": "a676e79246b4e4ac",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r07c03": {
+  "col": 3,
+  "h": 95,
+  "row": 7,
+  "sha256": "6dea1ff7f24ff15f",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r08c00": {
+  "col": 0,
+  "h": 95,
+  "row": 8,
+  "sha256": "fedfab7c884e5c27",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r08c01": {
+  "col": 1,
+  "h": 95,
+  "row": 8,
+  "sha256": "f69d0650c77cf504",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r08c02": {
+  "col": 2,
+  "h": 95,
+  "row": 8,
+  "sha256": "22e0de4f7a944bfc",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "booster_r08c03": {
+  "col": 3,
+  "h": 95,
+  "row": 8,
+  "sha256": "8e4431f49312fcea",
+  "sheet": "Jokers and Consumables - Booster Packs",
+  "w": 71
+ },
+ "card_r00c00": {
+  "col": 0,
+  "h": 95,
+  "row": 0,
+  "sha256": "23b7473e2e69a606",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c01": {
+  "col": 1,
+  "h": 95,
+  "row": 0,
+  "sha256": "28a24e5ba8b03a05",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c02": {
+  "col": 2,
+  "h": 95,
+  "row": 0,
+  "sha256": "368a8fee25f427ba",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c03": {
+  "col": 3,
+  "h": 95,
+  "row": 0,
+  "sha256": "03cba6db9400c19e",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c04": {
+  "col": 4,
+  "h": 95,
+  "row": 0,
+  "sha256": "12d03da854434b53",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c05": {
+  "col": 5,
+  "h": 95,
+  "row": 0,
+  "sha256": "4c742af97626b449",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c06": {
+  "col": 6,
+  "h": 95,
+  "row": 0,
+  "sha256": "19e15dd79627df96",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c07": {
+  "col": 7,
+  "h": 95,
+  "row": 0,
+  "sha256": "1f5222c7f7e9a111",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c08": {
+  "col": 8,
+  "h": 95,
+  "row": 0,
+  "sha256": "ed031dad4695d554",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c09": {
+  "col": 9,
+  "h": 95,
+  "row": 0,
+  "sha256": "3c55f4db8215c0a5",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c10": {
+  "col": 10,
+  "h": 95,
+  "row": 0,
+  "sha256": "282e53bb721f95c2",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c11": {
+  "col": 11,
+  "h": 95,
+  "row": 0,
+  "sha256": "d2da5cc592e76272",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r00c12": {
+  "col": 12,
+  "h": 95,
+  "row": 0,
+  "sha256": "3200f00bd05d3d43",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c00": {
+  "col": 0,
+  "h": 95,
+  "row": 1,
+  "sha256": "03431d1bfbbe001d",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c01": {
+  "col": 1,
+  "h": 95,
+  "row": 1,
+  "sha256": "aa2238e4697205c3",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c02": {
+  "col": 2,
+  "h": 95,
+  "row": 1,
+  "sha256": "b6f20163b7c8d865",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c03": {
+  "col": 3,
+  "h": 95,
+  "row": 1,
+  "sha256": "7c16b7eb34e04a46",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c04": {
+  "col": 4,
+  "h": 95,
+  "row": 1,
+  "sha256": "da5631ac63ec0176",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c05": {
+  "col": 5,
+  "h": 95,
+  "row": 1,
+  "sha256": "5cc2dab7df61a12d",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c06": {
+  "col": 6,
+  "h": 95,
+  "row": 1,
+  "sha256": "243c800bd748043f",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c07": {
+  "col": 7,
+  "h": 95,
+  "row": 1,
+  "sha256": "2d51e803c2b06611",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c08": {
+  "col": 8,
+  "h": 95,
+  "row": 1,
+  "sha256": "7b5ea08bc63e45d8",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c09": {
+  "col": 9,
+  "h": 95,
+  "row": 1,
+  "sha256": "2cd27ba2b4c2767b",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c10": {
+  "col": 10,
+  "h": 95,
+  "row": 1,
+  "sha256": "7983d6246621b2c5",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c11": {
+  "col": 11,
+  "h": 95,
+  "row": 1,
+  "sha256": "a625b4f0db8076b9",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r01c12": {
+  "col": 12,
+  "h": 95,
+  "row": 1,
+  "sha256": "ab5d869413ec922d",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c00": {
+  "col": 0,
+  "h": 95,
+  "row": 2,
+  "sha256": "22b6c9cfd0d0dffe",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c01": {
+  "col": 1,
+  "h": 95,
+  "row": 2,
+  "sha256": "1eede806c565f254",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c02": {
+  "col": 2,
+  "h": 95,
+  "row": 2,
+  "sha256": "4320258d74e9dd1e",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c03": {
+  "col": 3,
+  "h": 95,
+  "row": 2,
+  "sha256": "3b7812caf92885a3",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c04": {
+  "col": 4,
+  "h": 95,
+  "row": 2,
+  "sha256": "30969f4685547d2c",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c05": {
+  "col": 5,
+  "h": 95,
+  "row": 2,
+  "sha256": "61b7eaf94212fe84",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c06": {
+  "col": 6,
+  "h": 95,
+  "row": 2,
+  "sha256": "ec3ddc5ecd01e405",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c07": {
+  "col": 7,
+  "h": 95,
+  "row": 2,
+  "sha256": "6ec60268da328b8e",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c08": {
+  "col": 8,
+  "h": 95,
+  "row": 2,
+  "sha256": "9b5daadc4e1a42b0",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c09": {
+  "col": 9,
+  "h": 95,
+  "row": 2,
+  "sha256": "197a3b345c81dd23",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c10": {
+  "col": 10,
+  "h": 95,
+  "row": 2,
+  "sha256": "1fa4a6ee34d58893",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c11": {
+  "col": 11,
+  "h": 95,
+  "row": 2,
+  "sha256": "de40201a89cb8684",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r02c12": {
+  "col": 12,
+  "h": 95,
+  "row": 2,
+  "sha256": "58f7dc506b1acc1f",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c00": {
+  "col": 0,
+  "h": 95,
+  "row": 3,
+  "sha256": "97c87eeb55c5af31",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c01": {
+  "col": 1,
+  "h": 95,
+  "row": 3,
+  "sha256": "6e7c44d11fbdc20f",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c02": {
+  "col": 2,
+  "h": 95,
+  "row": 3,
+  "sha256": "ab5fbb434f0b0074",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c03": {
+  "col": 3,
+  "h": 95,
+  "row": 3,
+  "sha256": "86c692db80a7672f",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c04": {
+  "col": 4,
+  "h": 95,
+  "row": 3,
+  "sha256": "ce37c444e093b10c",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c05": {
+  "col": 5,
+  "h": 95,
+  "row": 3,
+  "sha256": "5548ff3c9ace514d",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c06": {
+  "col": 6,
+  "h": 95,
+  "row": 3,
+  "sha256": "67c7efe2bcf0967e",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c07": {
+  "col": 7,
+  "h": 95,
+  "row": 3,
+  "sha256": "c87b769039803fa7",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c08": {
+  "col": 8,
+  "h": 95,
+  "row": 3,
+  "sha256": "a24499c97676bd3d",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c09": {
+  "col": 9,
+  "h": 95,
+  "row": 3,
+  "sha256": "aaecaaf253c2fb69",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c10": {
+  "col": 10,
+  "h": 95,
+  "row": 3,
+  "sha256": "fad77e5184fdf933",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c11": {
+  "col": 11,
+  "h": 95,
+  "row": 3,
+  "sha256": "584090cafc935d34",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "card_r03c12": {
+  "col": 12,
+  "h": 95,
+  "row": 3,
+  "sha256": "e5261953b9f36b74",
+  "sheet": "Playing Cards - Playing Cards",
+  "w": 71
+ },
+ "cardhc_r00c00": {
+  "col": 0,
+  "h": 95,
+  "row": 0,
+  "sha256": "82ca615561971b19",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c01": {
+  "col": 1,
+  "h": 95,
+  "row": 0,
+  "sha256": "05e7982765e1dda4",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c02": {
+  "col": 2,
+  "h": 95,
+  "row": 0,
+  "sha256": "fba438c4455c19f6",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c03": {
+  "col": 3,
+  "h": 95,
+  "row": 0,
+  "sha256": "58ad52234105395d",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c04": {
+  "col": 4,
+  "h": 95,
+  "row": 0,
+  "sha256": "801860b181567ff1",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c05": {
+  "col": 5,
+  "h": 95,
+  "row": 0,
+  "sha256": "3026c024f5edbdcc",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c06": {
+  "col": 6,
+  "h": 95,
+  "row": 0,
+  "sha256": "b4bb32bb15d7580d",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c07": {
+  "col": 7,
+  "h": 95,
+  "row": 0,
+  "sha256": "650493f5ebf75d49",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c08": {
+  "col": 8,
+  "h": 95,
+  "row": 0,
+  "sha256": "ad1d98eb9a68d2d3",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c09": {
+  "col": 9,
+  "h": 95,
+  "row": 0,
+  "sha256": "0f807f3a523ddd4a",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c10": {
+  "col": 10,
+  "h": 95,
+  "row": 0,
+  "sha256": "86e6f0cf1f0c0895",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c11": {
+  "col": 11,
+  "h": 95,
+  "row": 0,
+  "sha256": "43d413142612244a",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r00c12": {
+  "col": 12,
+  "h": 95,
+  "row": 0,
+  "sha256": "3f35e9fd7dd6870d",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c00": {
+  "col": 0,
+  "h": 95,
+  "row": 1,
+  "sha256": "085a501a00ddd859",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c01": {
+  "col": 1,
+  "h": 95,
+  "row": 1,
+  "sha256": "622a84cb363ee401",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c02": {
+  "col": 2,
+  "h": 95,
+  "row": 1,
+  "sha256": "97cebce02a03fb87",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c03": {
+  "col": 3,
+  "h": 95,
+  "row": 1,
+  "sha256": "ed7f115023a7fc24",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c04": {
+  "col": 4,
+  "h": 95,
+  "row": 1,
+  "sha256": "acaaaded6f9df724",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c05": {
+  "col": 5,
+  "h": 95,
+  "row": 1,
+  "sha256": "ad88fe4bf1a35a20",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c06": {
+  "col": 6,
+  "h": 95,
+  "row": 1,
+  "sha256": "8ae4b6606a9589d3",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c07": {
+  "col": 7,
+  "h": 95,
+  "row": 1,
+  "sha256": "d20676f5ea85c7d1",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c08": {
+  "col": 8,
+  "h": 95,
+  "row": 1,
+  "sha256": "e51db62ef1455544",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c09": {
+  "col": 9,
+  "h": 95,
+  "row": 1,
+  "sha256": "371dbc9f76f6ba96",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c10": {
+  "col": 10,
+  "h": 95,
+  "row": 1,
+  "sha256": "05287342e87312aa",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c11": {
+  "col": 11,
+  "h": 95,
+  "row": 1,
+  "sha256": "2b7f12e54c3ba1de",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r01c12": {
+  "col": 12,
+  "h": 95,
+  "row": 1,
+  "sha256": "faccade398016c45",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c00": {
+  "col": 0,
+  "h": 95,
+  "row": 2,
+  "sha256": "1ae78620f321c7be",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c01": {
+  "col": 1,
+  "h": 95,
+  "row": 2,
+  "sha256": "61d8f19d39e4eb65",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c02": {
+  "col": 2,
+  "h": 95,
+  "row": 2,
+  "sha256": "e07477939a1703c3",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c03": {
+  "col": 3,
+  "h": 95,
+  "row": 2,
+  "sha256": "1732d851ba787f4b",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c04": {
+  "col": 4,
+  "h": 95,
+  "row": 2,
+  "sha256": "59f6d2115137ede3",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c05": {
+  "col": 5,
+  "h": 95,
+  "row": 2,
+  "sha256": "4e35110e86b5e89b",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c06": {
+  "col": 6,
+  "h": 95,
+  "row": 2,
+  "sha256": "53fdd39a691f9f9a",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c07": {
+  "col": 7,
+  "h": 95,
+  "row": 2,
+  "sha256": "bda9088182a70cbd",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c08": {
+  "col": 8,
+  "h": 95,
+  "row": 2,
+  "sha256": "edd93adfa2e7c7df",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c09": {
+  "col": 9,
+  "h": 95,
+  "row": 2,
+  "sha256": "5f07940efbb1060e",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c10": {
+  "col": 10,
+  "h": 95,
+  "row": 2,
+  "sha256": "48a8ce83773535ef",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c11": {
+  "col": 11,
+  "h": 95,
+  "row": 2,
+  "sha256": "d0d0981752164aa4",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r02c12": {
+  "col": 12,
+  "h": 95,
+  "row": 2,
+  "sha256": "e59af7e0a5a27d87",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c00": {
+  "col": 0,
+  "h": 95,
+  "row": 3,
+  "sha256": "7dc5883eb1f5ba1b",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c01": {
+  "col": 1,
+  "h": 95,
+  "row": 3,
+  "sha256": "0c10f3c03ad39ac5",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c02": {
+  "col": 2,
+  "h": 95,
+  "row": 3,
+  "sha256": "233dad48b58d6364",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c03": {
+  "col": 3,
+  "h": 95,
+  "row": 3,
+  "sha256": "5383c327000c67fe",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c04": {
+  "col": 4,
+  "h": 95,
+  "row": 3,
+  "sha256": "714563dfea9fc626",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c05": {
+  "col": 5,
+  "h": 95,
+  "row": 3,
+  "sha256": "cf88dfca47257165",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c06": {
+  "col": 6,
+  "h": 95,
+  "row": 3,
+  "sha256": "1eef6e4c74316dd8",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c07": {
+  "col": 7,
+  "h": 95,
+  "row": 3,
+  "sha256": "abadd195ebe4f004",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c08": {
+  "col": 8,
+  "h": 95,
+  "row": 3,
+  "sha256": "a0fddc0e34b69885",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c09": {
+  "col": 9,
+  "h": 95,
+  "row": 3,
+  "sha256": "f6aebfd5c7f0588b",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c10": {
+  "col": 10,
+  "h": 95,
+  "row": 3,
+  "sha256": "f0eed10c3ef4979f",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c11": {
+  "col": 11,
+  "h": 95,
+  "row": 3,
+  "sha256": "26ee0b413e58c05d",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "cardhc_r03c12": {
+  "col": 12,
+  "h": 95,
+  "row": 3,
+  "sha256": "9ec60c5b8362e0d9",
+  "sheet": "Playing Cards - Playing Cards (High Contrast)",
+  "w": 71
+ },
+ "joker_r00c00": {
+  "col": 0,
+  "h": 95,
+  "row": 0,
+  "sha256": "db00e15755d33659",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c01": {
+  "col": 1,
+  "h": 95,
+  "row": 0,
+  "sha256": "6b9cf09f16c0f95c",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c02": {
+  "col": 2,
+  "h": 95,
+  "row": 0,
+  "sha256": "c4ba63bd300fb371",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c03": {
+  "col": 3,
+  "h": 95,
+  "row": 0,
+  "sha256": "9f478000e55d2d80",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c04": {
+  "col": 4,
+  "h": 95,
+  "row": 0,
+  "sha256": "b193176da7c138a9",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c05": {
+  "col": 5,
+  "h": 95,
+  "row": 0,
+  "sha256": "d19b2502acac719b",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c06": {
+  "col": 6,
+  "h": 95,
+  "row": 0,
+  "sha256": "cbadc57878177ddc",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c07": {
+  "col": 7,
+  "h": 95,
+  "row": 0,
+  "sha256": "a7162b92ad0f52f8",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c08": {
+  "col": 8,
+  "h": 95,
+  "row": 0,
+  "sha256": "bbb34fe5b72b668f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r00c09": {
+  "col": 9,
+  "h": 95,
+  "row": 0,
+  "sha256": "800e7d3c19275f57",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c00": {
+  "col": 0,
+  "h": 95,
+  "row": 1,
+  "sha256": "c6cf7bf72e345e88",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c01": {
+  "col": 1,
+  "h": 95,
+  "row": 1,
+  "sha256": "1e2a40d5f58cc378",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c02": {
+  "col": 2,
+  "h": 95,
+  "row": 1,
+  "sha256": "3a0d79f01ab80e34",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c03": {
+  "col": 3,
+  "h": 95,
+  "row": 1,
+  "sha256": "1ff31d165f4c1dff",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c04": {
+  "col": 4,
+  "h": 95,
+  "row": 1,
+  "sha256": "a2fa8b6f15761127",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c05": {
+  "col": 5,
+  "h": 95,
+  "row": 1,
+  "sha256": "e05f882b04de7993",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c06": {
+  "col": 6,
+  "h": 95,
+  "row": 1,
+  "sha256": "bc34c49a92022aff",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c07": {
+  "col": 7,
+  "h": 95,
+  "row": 1,
+  "sha256": "b54979b280d0c5d1",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c08": {
+  "col": 8,
+  "h": 95,
+  "row": 1,
+  "sha256": "0295eef9f9c8d3b6",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r01c09": {
+  "col": 9,
+  "h": 95,
+  "row": 1,
+  "sha256": "8cac6d5dd6cacb27",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c00": {
+  "col": 0,
+  "h": 95,
+  "row": 2,
+  "sha256": "9177d3d264213066",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c01": {
+  "col": 1,
+  "h": 95,
+  "row": 2,
+  "sha256": "46f15b8895fab7d7",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c02": {
+  "col": 2,
+  "h": 95,
+  "row": 2,
+  "sha256": "345f2380dd9578e3",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c03": {
+  "col": 3,
+  "h": 95,
+  "row": 2,
+  "sha256": "6a9052c01e6d7d5e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c04": {
+  "col": 4,
+  "h": 95,
+  "row": 2,
+  "sha256": "244352c82c8ad4ee",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c05": {
+  "col": 5,
+  "h": 95,
+  "row": 2,
+  "sha256": "12de1d384285ac54",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c06": {
+  "col": 6,
+  "h": 95,
+  "row": 2,
+  "sha256": "64e78efa9e824e27",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c07": {
+  "col": 7,
+  "h": 95,
+  "row": 2,
+  "sha256": "7c9717b7bb261197",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c08": {
+  "col": 8,
+  "h": 95,
+  "row": 2,
+  "sha256": "ca19c8ce4cb3375c",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r02c09": {
+  "col": 9,
+  "h": 95,
+  "row": 2,
+  "sha256": "5be457ed287c4ac0",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c00": {
+  "col": 0,
+  "h": 95,
+  "row": 3,
+  "sha256": "30d78ddc54057e5c",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c01": {
+  "col": 1,
+  "h": 95,
+  "row": 3,
+  "sha256": "ee06b1a43eeece88",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c02": {
+  "col": 2,
+  "h": 95,
+  "row": 3,
+  "sha256": "225051c33f2ae2f3",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c03": {
+  "col": 3,
+  "h": 95,
+  "row": 3,
+  "sha256": "697ed9c2baa45c59",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c04": {
+  "col": 4,
+  "h": 95,
+  "row": 3,
+  "sha256": "edb4da61389be009",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c05": {
+  "col": 5,
+  "h": 95,
+  "row": 3,
+  "sha256": "e5f0c95d7cbd2d44",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c06": {
+  "col": 6,
+  "h": 95,
+  "row": 3,
+  "sha256": "5335c95174cb4ec9",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c07": {
+  "col": 7,
+  "h": 95,
+  "row": 3,
+  "sha256": "16d35a5fddf4c0d6",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c08": {
+  "col": 8,
+  "h": 95,
+  "row": 3,
+  "sha256": "11490032b007d1fe",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r03c09": {
+  "col": 9,
+  "h": 95,
+  "row": 3,
+  "sha256": "b79a7aeff26040b7",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c00": {
+  "col": 0,
+  "h": 95,
+  "row": 4,
+  "sha256": "b2a37195dc86b8a2",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c01": {
+  "col": 1,
+  "h": 95,
+  "row": 4,
+  "sha256": "a76fef291619eb58",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c02": {
+  "col": 2,
+  "h": 95,
+  "row": 4,
+  "sha256": "3d9aaa54f5a1c7ac",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c03": {
+  "col": 3,
+  "h": 95,
+  "row": 4,
+  "sha256": "7314ff01c236763a",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c04": {
+  "col": 4,
+  "h": 95,
+  "row": 4,
+  "sha256": "be3e542a56524174",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c05": {
+  "col": 5,
+  "h": 95,
+  "row": 4,
+  "sha256": "5f0037065a6df9d2",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c06": {
+  "col": 6,
+  "h": 95,
+  "row": 4,
+  "sha256": "42711b553df1321f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c07": {
+  "col": 7,
+  "h": 95,
+  "row": 4,
+  "sha256": "b9c77d2b8d150c25",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c08": {
+  "col": 8,
+  "h": 95,
+  "row": 4,
+  "sha256": "03bec09d158523d5",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r04c09": {
+  "col": 9,
+  "h": 95,
+  "row": 4,
+  "sha256": "73d5f0312a21e87c",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c00": {
+  "col": 0,
+  "h": 95,
+  "row": 5,
+  "sha256": "c87ff243bbc5d5cf",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c01": {
+  "col": 1,
+  "h": 95,
+  "row": 5,
+  "sha256": "62c5b9f27a69ae43",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c02": {
+  "col": 2,
+  "h": 95,
+  "row": 5,
+  "sha256": "eb7bca03522fdfa3",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c03": {
+  "col": 3,
+  "h": 95,
+  "row": 5,
+  "sha256": "ab806446c7a03999",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c04": {
+  "col": 4,
+  "h": 95,
+  "row": 5,
+  "sha256": "0e70d46c951b479a",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c05": {
+  "col": 5,
+  "h": 95,
+  "row": 5,
+  "sha256": "5d0d8e95b33624a3",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c06": {
+  "col": 6,
+  "h": 95,
+  "row": 5,
+  "sha256": "8b2ce97c95287363",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c07": {
+  "col": 7,
+  "h": 95,
+  "row": 5,
+  "sha256": "37a3ffa4661f538f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c08": {
+  "col": 8,
+  "h": 95,
+  "row": 5,
+  "sha256": "555d691d9a70b945",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r05c09": {
+  "col": 9,
+  "h": 95,
+  "row": 5,
+  "sha256": "39eb03d8ad6e86df",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c00": {
+  "col": 0,
+  "h": 95,
+  "row": 6,
+  "sha256": "23502a31df97f1ce",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c01": {
+  "col": 1,
+  "h": 95,
+  "row": 6,
+  "sha256": "36212919360ded5e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c02": {
+  "col": 2,
+  "h": 95,
+  "row": 6,
+  "sha256": "1e432bd2cd63363d",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c03": {
+  "col": 3,
+  "h": 95,
+  "row": 6,
+  "sha256": "534570c53e0dd2c7",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c04": {
+  "col": 4,
+  "h": 95,
+  "row": 6,
+  "sha256": "bc1db7f633a23fc9",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c05": {
+  "col": 5,
+  "h": 95,
+  "row": 6,
+  "sha256": "a6b6d60e26b9cc7e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c06": {
+  "col": 6,
+  "h": 95,
+  "row": 6,
+  "sha256": "5842e6502e47ec79",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c07": {
+  "col": 7,
+  "h": 95,
+  "row": 6,
+  "sha256": "8088d5b21d966d60",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c08": {
+  "col": 8,
+  "h": 95,
+  "row": 6,
+  "sha256": "00da94559b1ee2d3",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r06c09": {
+  "col": 9,
+  "h": 95,
+  "row": 6,
+  "sha256": "6ef412c9d048ad38",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c00": {
+  "col": 0,
+  "h": 95,
+  "row": 7,
+  "sha256": "ed62b3ded797d4d1",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c01": {
+  "col": 1,
+  "h": 95,
+  "row": 7,
+  "sha256": "ba52f7cb7ccc5b42",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c02": {
+  "col": 2,
+  "h": 95,
+  "row": 7,
+  "sha256": "dffb4e4cc9d2d84e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c03": {
+  "col": 3,
+  "h": 95,
+  "row": 7,
+  "sha256": "0920feb52cc8a874",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c04": {
+  "col": 4,
+  "h": 95,
+  "row": 7,
+  "sha256": "1f3d8b8430a69df0",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c05": {
+  "col": 5,
+  "h": 95,
+  "row": 7,
+  "sha256": "cb247a656b5b51d6",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c06": {
+  "col": 6,
+  "h": 95,
+  "row": 7,
+  "sha256": "9e422bd31fe7059a",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c07": {
+  "col": 7,
+  "h": 95,
+  "row": 7,
+  "sha256": "914270770563983e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c08": {
+  "col": 8,
+  "h": 95,
+  "row": 7,
+  "sha256": "96ecff7699e0fe54",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r07c09": {
+  "col": 9,
+  "h": 95,
+  "row": 7,
+  "sha256": "4a6a788f519f8c1b",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c00": {
+  "col": 0,
+  "h": 95,
+  "row": 8,
+  "sha256": "0247fc17d2c053aa",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c01": {
+  "col": 1,
+  "h": 95,
+  "row": 8,
+  "sha256": "a2da838e4c4f4f47",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c02": {
+  "col": 2,
+  "h": 95,
+  "row": 8,
+  "sha256": "922268afa9c5468f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c03": {
+  "col": 3,
+  "h": 95,
+  "row": 8,
+  "sha256": "3cdac9dccea37451",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c04": {
+  "col": 4,
+  "h": 95,
+  "row": 8,
+  "sha256": "261b7a730bb88ca6",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c05": {
+  "col": 5,
+  "h": 95,
+  "row": 8,
+  "sha256": "722ca3b1be5bf074",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c06": {
+  "col": 6,
+  "h": 95,
+  "row": 8,
+  "sha256": "14b29836a6f05dcb",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c07": {
+  "col": 7,
+  "h": 95,
+  "row": 8,
+  "sha256": "6306b94d0bad769f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c08": {
+  "col": 8,
+  "h": 95,
+  "row": 8,
+  "sha256": "9d178e59f3cdbb21",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r08c09": {
+  "col": 9,
+  "h": 95,
+  "row": 8,
+  "sha256": "f6eaad790a3efb65",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r09c02": {
+  "col": 2,
+  "h": 95,
+  "row": 9,
+  "sha256": "47e23c0fc71c3120",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r09c03": {
+  "col": 3,
+  "h": 95,
+  "row": 9,
+  "sha256": "47e66086d646db15",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r09c04": {
+  "col": 4,
+  "h": 95,
+  "row": 9,
+  "sha256": "b06061a377112e66",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r09c05": {
+  "col": 5,
+  "h": 95,
+  "row": 9,
+  "sha256": "88dcc1b3e13968d5",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r09c06": {
+  "col": 6,
+  "h": 95,
+  "row": 9,
+  "sha256": "3808cc61e82117cb",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r09c07": {
+  "col": 7,
+  "h": 95,
+  "row": 9,
+  "sha256": "6224ebfc5273711b",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r09c08": {
+  "col": 8,
+  "h": 95,
+  "row": 9,
+  "sha256": "808b607ede37d5da",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r09c09": {
+  "col": 9,
+  "h": 95,
+  "row": 9,
+  "sha256": "1bdf4c54a6a39122",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c00": {
+  "col": 0,
+  "h": 95,
+  "row": 10,
+  "sha256": "186743b86044060f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c01": {
+  "col": 1,
+  "h": 95,
+  "row": 10,
+  "sha256": "a9caa43c21b51204",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c02": {
+  "col": 2,
+  "h": 95,
+  "row": 10,
+  "sha256": "d6137a28ce69dd4f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c03": {
+  "col": 3,
+  "h": 95,
+  "row": 10,
+  "sha256": "5bee9ca80e629875",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c04": {
+  "col": 4,
+  "h": 95,
+  "row": 10,
+  "sha256": "f4b84c246188b76d",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c05": {
+  "col": 5,
+  "h": 95,
+  "row": 10,
+  "sha256": "f5d009c275b4bf92",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c06": {
+  "col": 6,
+  "h": 95,
+  "row": 10,
+  "sha256": "7ec96c0dafa8ddc5",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c07": {
+  "col": 7,
+  "h": 95,
+  "row": 10,
+  "sha256": "b2b8dc2a34d3acf7",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c08": {
+  "col": 8,
+  "h": 95,
+  "row": 10,
+  "sha256": "2cfdfa8464fdd164",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r10c09": {
+  "col": 9,
+  "h": 95,
+  "row": 10,
+  "sha256": "5619e2438728f857",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c00": {
+  "col": 0,
+  "h": 95,
+  "row": 11,
+  "sha256": "64faa990a260f1cc",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c01": {
+  "col": 1,
+  "h": 95,
+  "row": 11,
+  "sha256": "c0341430c856b2e1",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c02": {
+  "col": 2,
+  "h": 95,
+  "row": 11,
+  "sha256": "e153fccb3d7e9c87",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c03": {
+  "col": 3,
+  "h": 95,
+  "row": 11,
+  "sha256": "b3783d843cf366e6",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c04": {
+  "col": 4,
+  "h": 95,
+  "row": 11,
+  "sha256": "98c5760e2b47c3b2",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c05": {
+  "col": 5,
+  "h": 95,
+  "row": 11,
+  "sha256": "f65acc6fb008af65",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c06": {
+  "col": 6,
+  "h": 95,
+  "row": 11,
+  "sha256": "ff1b84b773f60479",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c07": {
+  "col": 7,
+  "h": 95,
+  "row": 11,
+  "sha256": "88e466a250d399d9",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c08": {
+  "col": 8,
+  "h": 95,
+  "row": 11,
+  "sha256": "f662df7682356f1e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r11c09": {
+  "col": 9,
+  "h": 95,
+  "row": 11,
+  "sha256": "4a9e7c91fe78b736",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c00": {
+  "col": 0,
+  "h": 95,
+  "row": 12,
+  "sha256": "ce470a54108a0e79",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c01": {
+  "col": 1,
+  "h": 95,
+  "row": 12,
+  "sha256": "ffd8c7fa538b19f3",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c02": {
+  "col": 2,
+  "h": 95,
+  "row": 12,
+  "sha256": "63a5917f88759d54",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c03": {
+  "col": 3,
+  "h": 95,
+  "row": 12,
+  "sha256": "136748b755251563",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c04": {
+  "col": 4,
+  "h": 95,
+  "row": 12,
+  "sha256": "a8221ba53c0b1b42",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c05": {
+  "col": 5,
+  "h": 95,
+  "row": 12,
+  "sha256": "d3b2cd1fa2a14797",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c06": {
+  "col": 6,
+  "h": 95,
+  "row": 12,
+  "sha256": "b529d885f5d88a63",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c07": {
+  "col": 7,
+  "h": 95,
+  "row": 12,
+  "sha256": "0f80b635b9e1f96e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c08": {
+  "col": 8,
+  "h": 95,
+  "row": 12,
+  "sha256": "712c03676b9037b1",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r12c09": {
+  "col": 9,
+  "h": 95,
+  "row": 12,
+  "sha256": "3363031cc2b7c83e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c00": {
+  "col": 0,
+  "h": 95,
+  "row": 13,
+  "sha256": "37f624b22c7aa229",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c01": {
+  "col": 1,
+  "h": 95,
+  "row": 13,
+  "sha256": "06863ff1180dc31d",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c02": {
+  "col": 2,
+  "h": 95,
+  "row": 13,
+  "sha256": "b9efa608d740e943",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c03": {
+  "col": 3,
+  "h": 95,
+  "row": 13,
+  "sha256": "ab3d8e8a2f23623f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c04": {
+  "col": 4,
+  "h": 95,
+  "row": 13,
+  "sha256": "5f956b80a2b2dfce",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c05": {
+  "col": 5,
+  "h": 95,
+  "row": 13,
+  "sha256": "26c4adcba9786f2e",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c06": {
+  "col": 6,
+  "h": 95,
+  "row": 13,
+  "sha256": "e1ae00df05ca5a03",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c07": {
+  "col": 7,
+  "h": 95,
+  "row": 13,
+  "sha256": "59a5315d226efc76",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c08": {
+  "col": 8,
+  "h": 95,
+  "row": 13,
+  "sha256": "e99cbc528af27607",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r13c09": {
+  "col": 9,
+  "h": 95,
+  "row": 13,
+  "sha256": "6368c0673d551f22",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c00": {
+  "col": 0,
+  "h": 95,
+  "row": 14,
+  "sha256": "c786623da0b6da85",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c01": {
+  "col": 1,
+  "h": 95,
+  "row": 14,
+  "sha256": "10a279d74243aa42",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c02": {
+  "col": 2,
+  "h": 95,
+  "row": 14,
+  "sha256": "f792ea243e1236c9",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c03": {
+  "col": 3,
+  "h": 95,
+  "row": 14,
+  "sha256": "2dd79f1e45a22014",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c04": {
+  "col": 4,
+  "h": 95,
+  "row": 14,
+  "sha256": "37554401a3166601",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c05": {
+  "col": 5,
+  "h": 95,
+  "row": 14,
+  "sha256": "37c48b81da9193d4",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c06": {
+  "col": 6,
+  "h": 95,
+  "row": 14,
+  "sha256": "342666b5043da135",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c07": {
+  "col": 7,
+  "h": 95,
+  "row": 14,
+  "sha256": "7775840343529449",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c08": {
+  "col": 8,
+  "h": 95,
+  "row": 14,
+  "sha256": "0cf704af4978efd8",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r14c09": {
+  "col": 9,
+  "h": 95,
+  "row": 14,
+  "sha256": "4319d13533ece617",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c00": {
+  "col": 0,
+  "h": 95,
+  "row": 15,
+  "sha256": "d5b3c6fc4545bc20",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c01": {
+  "col": 1,
+  "h": 95,
+  "row": 15,
+  "sha256": "722c59caf1252a96",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c02": {
+  "col": 2,
+  "h": 95,
+  "row": 15,
+  "sha256": "b0286a2aed442584",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c03": {
+  "col": 3,
+  "h": 95,
+  "row": 15,
+  "sha256": "f44ba6e646ed05de",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c04": {
+  "col": 4,
+  "h": 95,
+  "row": 15,
+  "sha256": "9a0673018e399191",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c05": {
+  "col": 5,
+  "h": 95,
+  "row": 15,
+  "sha256": "f7c59c7709d807ee",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c06": {
+  "col": 6,
+  "h": 95,
+  "row": 15,
+  "sha256": "176460769602aa4f",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c07": {
+  "col": 7,
+  "h": 95,
+  "row": 15,
+  "sha256": "f1a44a7b2b1887e6",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c08": {
+  "col": 8,
+  "h": 95,
+  "row": 15,
+  "sha256": "6d7d1401f800fbe1",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "joker_r15c09": {
+  "col": 9,
+  "h": 95,
+  "row": 15,
+  "sha256": "f30bec76701bc4c8",
+  "sheet": "Jokers and Consumables - Jokers",
+  "w": 71
+ },
+ "stake_r00c00": {
+  "col": 0,
+  "h": 29,
+  "row": 0,
+  "sha256": "914470844775ceda",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r00c01": {
+  "col": 1,
+  "h": 29,
+  "row": 0,
+  "sha256": "96bc2b132b817170",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r00c02": {
+  "col": 2,
+  "h": 29,
+  "row": 0,
+  "sha256": "1d43700eb5e4c4da",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r00c03": {
+  "col": 3,
+  "h": 29,
+  "row": 0,
+  "sha256": "421076a32ba8db06",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r00c04": {
+  "col": 4,
+  "h": 29,
+  "row": 0,
+  "sha256": "abeac5624edb918f",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r01c00": {
+  "col": 0,
+  "h": 29,
+  "row": 1,
+  "sha256": "9d1bd2883b768ac3",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r01c01": {
+  "col": 1,
+  "h": 29,
+  "row": 1,
+  "sha256": "216ffa1d97ba172e",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r01c02": {
+  "col": 2,
+  "h": 29,
+  "row": 1,
+  "sha256": "fd7dc146a0c002be",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r01c03": {
+  "col": 3,
+  "h": 29,
+  "row": 1,
+  "sha256": "3471fbd283b82f52",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "stake_r01c04": {
+  "col": 4,
+  "h": 29,
+  "row": 1,
+  "sha256": "ed593fb9090ee3e9",
+  "sheet": "Blinds - Stakes",
+  "w": 29
+ },
+ "sticker_r00c00": {
+  "col": 0,
+  "h": 95,
+  "row": 0,
+  "sha256": "947200c8b45d8ca3",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r00c01": {
+  "col": 1,
+  "h": 95,
+  "row": 0,
+  "sha256": "adee9fad6abe59b0",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r00c02": {
+  "col": 2,
+  "h": 95,
+  "row": 0,
+  "sha256": "075286cb07336c21",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r00c03": {
+  "col": 3,
+  "h": 95,
+  "row": 0,
+  "sha256": "7cf5221b965d4193",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r00c04": {
+  "col": 4,
+  "h": 95,
+  "row": 0,
+  "sha256": "cdf2bc06c0b694f5",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r01c00": {
+  "col": 0,
+  "h": 95,
+  "row": 1,
+  "sha256": "cbc0d6ade6202dd4",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r01c01": {
+  "col": 1,
+  "h": 95,
+  "row": 1,
+  "sha256": "ab8e04f7c4a230a7",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r01c02": {
+  "col": 2,
+  "h": 95,
+  "row": 1,
+  "sha256": "30c093c17cbfd710",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r01c03": {
+  "col": 3,
+  "h": 95,
+  "row": 1,
+  "sha256": "97a13e8469350c8c",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r02c00": {
+  "col": 0,
+  "h": 95,
+  "row": 2,
+  "sha256": "9b1ac2d5c62fe25e",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "sticker_r02c01": {
+  "col": 1,
+  "h": 95,
+  "row": 2,
+  "sha256": "6a137c3ee38198a8",
+  "sheet": "Jokers and Consumables - Stickers",
+  "w": 71
+ },
+ "tag_r00c00": {
+  "col": 0,
+  "h": 34,
+  "row": 0,
+  "sha256": "fdc38adc32a25f91",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r00c01": {
+  "col": 1,
+  "h": 34,
+  "row": 0,
+  "sha256": "36fbeb28b7221492",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r00c02": {
+  "col": 2,
+  "h": 34,
+  "row": 0,
+  "sha256": "c1c873b865acf1ee",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r00c03": {
+  "col": 3,
+  "h": 34,
+  "row": 0,
+  "sha256": "af1e157b3be1fe27",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r00c04": {
+  "col": 4,
+  "h": 34,
+  "row": 0,
+  "sha256": "1eb14ddc975220f9",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r00c05": {
+  "col": 5,
+  "h": 34,
+  "row": 0,
+  "sha256": "f956f92c62fc3c9b",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r01c00": {
+  "col": 0,
+  "h": 34,
+  "row": 1,
+  "sha256": "0b146baf460d1944",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r01c01": {
+  "col": 1,
+  "h": 34,
+  "row": 1,
+  "sha256": "06234aa5cef6b883",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r01c02": {
+  "col": 2,
+  "h": 34,
+  "row": 1,
+  "sha256": "192f578e458d4be9",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r01c03": {
+  "col": 3,
+  "h": 34,
+  "row": 1,
+  "sha256": "9be3c16ffbcb57c6",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r01c04": {
+  "col": 4,
+  "h": 34,
+  "row": 1,
+  "sha256": "bfa6b530c31d1613",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r01c05": {
+  "col": 5,
+  "h": 34,
+  "row": 1,
+  "sha256": "e7274baa4b46873c",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r02c00": {
+  "col": 0,
+  "h": 34,
+  "row": 2,
+  "sha256": "4f80bcf09ae1d127",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r02c01": {
+  "col": 1,
+  "h": 34,
+  "row": 2,
+  "sha256": "aff0404e5f0d060f",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r02c02": {
+  "col": 2,
+  "h": 34,
+  "row": 2,
+  "sha256": "a178cf49b9e07b21",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r02c03": {
+  "col": 3,
+  "h": 34,
+  "row": 2,
+  "sha256": "52ff56849c66a5f6",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r02c04": {
+  "col": 4,
+  "h": 34,
+  "row": 2,
+  "sha256": "8e7995cee3199d6a",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r02c05": {
+  "col": 5,
+  "h": 34,
+  "row": 2,
+  "sha256": "d2ddd6faecf17560",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r03c00": {
+  "col": 0,
+  "h": 34,
+  "row": 3,
+  "sha256": "1cb6abe45da91541",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r03c01": {
+  "col": 1,
+  "h": 34,
+  "row": 3,
+  "sha256": "0805aa569c92b54c",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r03c02": {
+  "col": 2,
+  "h": 34,
+  "row": 3,
+  "sha256": "78b0817efc6ccf90",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r03c03": {
+  "col": 3,
+  "h": 34,
+  "row": 3,
+  "sha256": "e1f092efa962af53",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r03c04": {
+  "col": 4,
+  "h": 34,
+  "row": 3,
+  "sha256": "e710e4bfae892acb",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r03c05": {
+  "col": 5,
+  "h": 34,
+  "row": 3,
+  "sha256": "e1ec42aa0a57c601",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tag_r04c03": {
+  "col": 3,
+  "h": 34,
+  "row": 4,
+  "sha256": "e99b5972b4637525",
+  "sheet": "Blinds - Tags",
+  "w": 34
+ },
+ "tarot_r00c00": {
+  "col": 0,
+  "h": 95,
+  "row": 0,
+  "sha256": "3a191809b6d6f2af",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c01": {
+  "col": 1,
+  "h": 95,
+  "row": 0,
+  "sha256": "ab4e5fcec0a120a4",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c02": {
+  "col": 2,
+  "h": 95,
+  "row": 0,
+  "sha256": "5d5baa4c1b3d7346",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c03": {
+  "col": 3,
+  "h": 95,
+  "row": 0,
+  "sha256": "4085e8d8fdce3a90",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c04": {
+  "col": 4,
+  "h": 95,
+  "row": 0,
+  "sha256": "32e3ae8337de5a1e",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c05": {
+  "col": 5,
+  "h": 95,
+  "row": 0,
+  "sha256": "532e82650612aa53",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c06": {
+  "col": 6,
+  "h": 95,
+  "row": 0,
+  "sha256": "66046827a8468985",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c07": {
+  "col": 7,
+  "h": 95,
+  "row": 0,
+  "sha256": "e39bda835d335ab3",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c08": {
+  "col": 8,
+  "h": 95,
+  "row": 0,
+  "sha256": "a32b9a91f20ba96d",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r00c09": {
+  "col": 9,
+  "h": 95,
+  "row": 0,
+  "sha256": "76ff7bd28eb4efc4",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c00": {
+  "col": 0,
+  "h": 95,
+  "row": 1,
+  "sha256": "91dc152df20aa58e",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c01": {
+  "col": 1,
+  "h": 95,
+  "row": 1,
+  "sha256": "3fa170bd1e5185a8",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c02": {
+  "col": 2,
+  "h": 95,
+  "row": 1,
+  "sha256": "493773d5b158aa12",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c03": {
+  "col": 3,
+  "h": 95,
+  "row": 1,
+  "sha256": "0bd10c211e0dc48b",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c04": {
+  "col": 4,
+  "h": 95,
+  "row": 1,
+  "sha256": "849d3bafa042e9c5",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c05": {
+  "col": 5,
+  "h": 95,
+  "row": 1,
+  "sha256": "267ac33f5e7f1ff0",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c06": {
+  "col": 6,
+  "h": 95,
+  "row": 1,
+  "sha256": "5345280b7f99dcf4",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c07": {
+  "col": 7,
+  "h": 95,
+  "row": 1,
+  "sha256": "04ad7089f4ac921a",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c08": {
+  "col": 8,
+  "h": 95,
+  "row": 1,
+  "sha256": "2f43b2635ceb7fe7",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r01c09": {
+  "col": 9,
+  "h": 95,
+  "row": 1,
+  "sha256": "94b5f934b025d1e5",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c00": {
+  "col": 0,
+  "h": 95,
+  "row": 2,
+  "sha256": "08d0ec3b40400fa5",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c01": {
+  "col": 1,
+  "h": 95,
+  "row": 2,
+  "sha256": "bb49481946fecda5",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c02": {
+  "col": 2,
+  "h": 95,
+  "row": 2,
+  "sha256": "be1df340265dc8cf",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c03": {
+  "col": 3,
+  "h": 95,
+  "row": 2,
+  "sha256": "6031535045e2abe0",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c04": {
+  "col": 4,
+  "h": 95,
+  "row": 2,
+  "sha256": "b2cb9da6115acb38",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c05": {
+  "col": 5,
+  "h": 95,
+  "row": 2,
+  "sha256": "f1e11ca0551f1ee9",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c06": {
+  "col": 6,
+  "h": 95,
+  "row": 2,
+  "sha256": "975ffda88b4994fc",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c07": {
+  "col": 7,
+  "h": 95,
+  "row": 2,
+  "sha256": "009c8b8efbd646c7",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c08": {
+  "col": 8,
+  "h": 95,
+  "row": 2,
+  "sha256": "e9385cfc1873a95a",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r02c09": {
+  "col": 9,
+  "h": 95,
+  "row": 2,
+  "sha256": "900abcab2a92ea3a",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c00": {
+  "col": 0,
+  "h": 95,
+  "row": 3,
+  "sha256": "e28d4b82ce4d1dd4",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c01": {
+  "col": 1,
+  "h": 95,
+  "row": 3,
+  "sha256": "8e0a7ba8f97cc9d1",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c02": {
+  "col": 2,
+  "h": 95,
+  "row": 3,
+  "sha256": "2039821ac9425b17",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c03": {
+  "col": 3,
+  "h": 95,
+  "row": 3,
+  "sha256": "5a620b336cd0cbf6",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c04": {
+  "col": 4,
+  "h": 95,
+  "row": 3,
+  "sha256": "e5b6b6c6838d7d02",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c05": {
+  "col": 5,
+  "h": 95,
+  "row": 3,
+  "sha256": "d7b240504c22538a",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c06": {
+  "col": 6,
+  "h": 95,
+  "row": 3,
+  "sha256": "f61eb3fc4df8b902",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c07": {
+  "col": 7,
+  "h": 95,
+  "row": 3,
+  "sha256": "837777aa6d481dce",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c08": {
+  "col": 8,
+  "h": 95,
+  "row": 3,
+  "sha256": "cc90c3fce0bb9aef",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r03c09": {
+  "col": 9,
+  "h": 95,
+  "row": 3,
+  "sha256": "bf73f1cbd6d6668a",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c00": {
+  "col": 0,
+  "h": 95,
+  "row": 4,
+  "sha256": "142282453712ddf3",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c01": {
+  "col": 1,
+  "h": 95,
+  "row": 4,
+  "sha256": "0539ba8624bf96d1",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c02": {
+  "col": 2,
+  "h": 95,
+  "row": 4,
+  "sha256": "107d080248ed1861",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c03": {
+  "col": 3,
+  "h": 95,
+  "row": 4,
+  "sha256": "524b3b39598d8f9c",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c04": {
+  "col": 4,
+  "h": 95,
+  "row": 4,
+  "sha256": "88bc2403b213dc81",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c05": {
+  "col": 5,
+  "h": 95,
+  "row": 4,
+  "sha256": "8bc736c238cf8d4f",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c06": {
+  "col": 6,
+  "h": 95,
+  "row": 4,
+  "sha256": "3f630a45644c8684",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c07": {
+  "col": 7,
+  "h": 95,
+  "row": 4,
+  "sha256": "ecb0bd0e6252d1a5",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c08": {
+  "col": 8,
+  "h": 95,
+  "row": 4,
+  "sha256": "cc84e4d2a6f11041",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r04c09": {
+  "col": 9,
+  "h": 95,
+  "row": 4,
+  "sha256": "a29759a21f1a33c2",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r05c00": {
+  "col": 0,
+  "h": 95,
+  "row": 5,
+  "sha256": "aace729c63145870",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r05c01": {
+  "col": 1,
+  "h": 95,
+  "row": 5,
+  "sha256": "de499b0367cf0cbb",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r05c02": {
+  "col": 2,
+  "h": 95,
+  "row": 5,
+  "sha256": "bc098ddffe494b7c",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r05c03": {
+  "col": 3,
+  "h": 95,
+  "row": 5,
+  "sha256": "e226ffe087888467",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r05c04": {
+  "col": 4,
+  "h": 95,
+  "row": 5,
+  "sha256": "af5e07aeb0de6997",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "tarot_r05c05": {
+  "col": 5,
+  "h": 95,
+  "row": 5,
+  "sha256": "40a3a83fcc920385",
+  "sheet": "Jokers and Consumables - Tarot, Planet and Spectral Cards",
+  "w": 71
+ },
+ "ui_r00c00": {
+  "col": 0,
+  "h": 16,
+  "row": 0,
+  "sha256": "065f7eedac8add6c",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r00c01": {
+  "col": 1,
+  "h": 16,
+  "row": 0,
+  "sha256": "456136dd93be6eaa",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 14
+ },
+ "ui_r00c02": {
+  "col": 2,
+  "h": 16,
+  "row": 0,
+  "sha256": "6f39de16900c149f",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 13
+ },
+ "ui_r00c03": {
+  "col": 3,
+  "h": 16,
+  "row": 0,
+  "sha256": "d894978ba1a2b1ad",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 14
+ },
+ "ui_r01c00": {
+  "col": 0,
+  "h": 16,
+  "row": 1,
+  "sha256": "4bd1b2045b7c3c71",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r01c01": {
+  "col": 1,
+  "h": 16,
+  "row": 1,
+  "sha256": "237c4def5ba5d5af",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r01c02": {
+  "col": 2,
+  "h": 16,
+  "row": 1,
+  "sha256": "481551f10a1f14fb",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r01c03": {
+  "col": 3,
+  "h": 16,
+  "row": 1,
+  "sha256": "f8e33642f8e79dc5",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r02c00": {
+  "col": 0,
+  "h": 16,
+  "row": 2,
+  "sha256": "065f7eedac8add6c",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r02c01": {
+  "col": 1,
+  "h": 16,
+  "row": 2,
+  "sha256": "456136dd93be6eaa",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 14
+ },
+ "ui_r02c02": {
+  "col": 2,
+  "h": 16,
+  "row": 2,
+  "sha256": "6f39de16900c149f",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 13
+ },
+ "ui_r02c03": {
+  "col": 3,
+  "h": 16,
+  "row": 2,
+  "sha256": "d894978ba1a2b1ad",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 14
+ },
+ "ui_r03c00": {
+  "col": 0,
+  "h": 16,
+  "row": 3,
+  "sha256": "5657fb00aa7ce27a",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r03c01": {
+  "col": 1,
+  "h": 16,
+  "row": 3,
+  "sha256": "47f9666116032bac",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r03c02": {
+  "col": 2,
+  "h": 16,
+  "row": 3,
+  "sha256": "e51077f927eeb05b",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "ui_r03c03": {
+  "col": 3,
+  "h": 16,
+  "row": 3,
+  "sha256": "f0ee116edcadc4a2",
+  "sheet": "Miscellaneous - UI Assets",
+  "w": 16
+ },
+ "voucher_r00c00": {
+  "col": 0,
+  "h": 95,
+  "row": 0,
+  "sha256": "f81387029a44a073",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r00c01": {
+  "col": 1,
+  "h": 95,
+  "row": 0,
+  "sha256": "22bb0a1c4e8d63b6",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r00c02": {
+  "col": 2,
+  "h": 95,
+  "row": 0,
+  "sha256": "c4e0abf9c0b27460",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r00c03": {
+  "col": 3,
+  "h": 95,
+  "row": 0,
+  "sha256": "7cef19f2a0155b82",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r00c04": {
+  "col": 4,
+  "h": 95,
+  "row": 0,
+  "sha256": "67fd165166d4157f",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r00c05": {
+  "col": 5,
+  "h": 95,
+  "row": 0,
+  "sha256": "1e6eee18fd53060b",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r00c06": {
+  "col": 6,
+  "h": 95,
+  "row": 0,
+  "sha256": "a1af4f26d9dc9c5e",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r00c07": {
+  "col": 7,
+  "h": 95,
+  "row": 0,
+  "sha256": "f34aa8b6b41a9495",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r01c00": {
+  "col": 0,
+  "h": 95,
+  "row": 1,
+  "sha256": "95cdc5ef444c883c",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r01c01": {
+  "col": 1,
+  "h": 95,
+  "row": 1,
+  "sha256": "3a10bfa14dd83607",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r01c02": {
+  "col": 2,
+  "h": 95,
+  "row": 1,
+  "sha256": "47a48cb37ebe6550",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r01c03": {
+  "col": 3,
+  "h": 95,
+  "row": 1,
+  "sha256": "3afe0d8e8badd902",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r01c04": {
+  "col": 4,
+  "h": 95,
+  "row": 1,
+  "sha256": "4118972e573f1696",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r01c05": {
+  "col": 5,
+  "h": 95,
+  "row": 1,
+  "sha256": "91bd6391672dc55c",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r01c06": {
+  "col": 6,
+  "h": 95,
+  "row": 1,
+  "sha256": "e42306b19f596103",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r01c07": {
+  "col": 7,
+  "h": 95,
+  "row": 1,
+  "sha256": "5e9093ad99a6e746",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c00": {
+  "col": 0,
+  "h": 95,
+  "row": 2,
+  "sha256": "be8454d225ebe550",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c01": {
+  "col": 1,
+  "h": 95,
+  "row": 2,
+  "sha256": "9a454bf53fb6ff3d",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c02": {
+  "col": 2,
+  "h": 95,
+  "row": 2,
+  "sha256": "fd7cc0fe0ceee4a9",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c03": {
+  "col": 3,
+  "h": 95,
+  "row": 2,
+  "sha256": "389b5443b5ac3c52",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c04": {
+  "col": 4,
+  "h": 95,
+  "row": 2,
+  "sha256": "7a094851bdf03300",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c05": {
+  "col": 5,
+  "h": 95,
+  "row": 2,
+  "sha256": "222c86f8f6a73464",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c06": {
+  "col": 6,
+  "h": 95,
+  "row": 2,
+  "sha256": "9a7f96ccfd1b6493",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c07": {
+  "col": 7,
+  "h": 95,
+  "row": 2,
+  "sha256": "7ba026edf738353a",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r02c08": {
+  "col": 8,
+  "h": 95,
+  "row": 2,
+  "sha256": "d15dce2cc082f698",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c00": {
+  "col": 0,
+  "h": 95,
+  "row": 3,
+  "sha256": "1e718658c60c7a0b",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c01": {
+  "col": 1,
+  "h": 95,
+  "row": 3,
+  "sha256": "6e7e8f1e36bd3e2b",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c02": {
+  "col": 2,
+  "h": 95,
+  "row": 3,
+  "sha256": "fe00a20b14e3f297",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c03": {
+  "col": 3,
+  "h": 95,
+  "row": 3,
+  "sha256": "ff0837104eae7e25",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c04": {
+  "col": 4,
+  "h": 95,
+  "row": 3,
+  "sha256": "0275013c3d1ef7bc",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c05": {
+  "col": 5,
+  "h": 95,
+  "row": 3,
+  "sha256": "bbed221ad30bf847",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c06": {
+  "col": 6,
+  "h": 95,
+  "row": 3,
+  "sha256": "b33d0cd64fccf57d",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c07": {
+  "col": 7,
+  "h": 95,
+  "row": 3,
+  "sha256": "259877aaa0b38b7b",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ },
+ "voucher_r03c08": {
+  "col": 8,
+  "h": 95,
+  "row": 3,
+  "sha256": "1672ca5bf3a5cedb",
+  "sheet": "Jokers and Consumables - Vouchers",
+  "w": 71
+ }
+}
