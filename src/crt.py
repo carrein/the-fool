@@ -85,7 +85,8 @@ def bloom(img, strength=0.3, threshold=0.72, radius=40):
         return img
     from PIL import ImageFilter
     a = np.asarray(img.convert("RGB")).astype(np.float32) / 255
-    lum = a @ np.array([0.299, 0.587, 0.114], np.float32)
+    with np.errstate(all="ignore"):   # macOS Accelerate raises spurious FP warnings on this matmul; result is fine
+        lum = a @ np.array([0.299, 0.587, 0.114], np.float32)
     bright = a * np.clip((lum - threshold) / (1 - threshold), 0, 1)[..., None]
     small = Image.fromarray((bright * 255).astype(np.uint8)).resize((a.shape[1] // 4, a.shape[0] // 4), Image.BILINEAR)
     glow = small.filter(ImageFilter.GaussianBlur(radius / 4)).resize((a.shape[1], a.shape[0]), Image.BILINEAR)

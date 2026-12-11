@@ -6,7 +6,9 @@ Outputs (all under ./assets):
   12x/<id>.png       x12 nearest-neighbour (1 art px = 12 canvas px, the mat grid)
   manifest.json      id -> sheet, col, row, size, sha256 of the 1x pixels
   contact/<sheet>.png  labelled contact sheet for picking ids
-Re-running produces byte-identical sprites; it wipes ./assets first.
+Re-running produces byte-identical sprites. It wipes only assets/1x, assets/12x and assets/contact first;
+the hand-redrawn assets/1x_poker, fonts, backgrounds and sheets are never touched. 12x/ and contact/ are
+reference output only (git-ignored); the renderer reads 1x/ and 1x_poker/.
 """
 import hashlib
 import json
