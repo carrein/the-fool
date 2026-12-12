@@ -1,4 +1,4 @@
-# The Fool
+# fool
 
 A 160 × 89 cm, 10-seat poker mat in Balatro's pixel style, generated in Python (Pillow + numpy)
 and printed on rubber.

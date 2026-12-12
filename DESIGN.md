@@ -1,4 +1,4 @@
-# The Fool: design notes
+# fool: design notes
 
 A print-ready 10-seat poker mat built in Python (Pillow + numpy) from Balatro's sprite sheets.
 

@@ -1,14 +1,14 @@
-"""The Fool poker mat: one entry point.
+"""fool poker mat: one entry point.
 
   python make.py preview            -> out/preview.png (2400 px wide) + out/corner.png, seen from seats 1-2-3
   python make.py full               -> out/mat_full.png (full size, 162 x 91 cm with bleed, 150 dpi)
   python make.py export [--seller]  -> final/ print files:
-                                         the-fool_162x91cm_bleed_150dpi.png   (full canvas, 1 cm bleed each side)
-                                         the-fool_160x89cm_150dpi.jpg         (trimmed to the finished size)
-                                         the-fool_161x90cm_150dpi.png         (--seller: 0.5 cm bleed, if the printer asks)
-                                         the-fool_161x90cm_300dpi.png         (--seller: the same pixels doubled)
+                                         fool_162x91cm_bleed_150dpi.png   (full canvas, 1 cm bleed each side)
+                                         fool_160x89cm_150dpi.jpg         (trimmed to the finished size)
+                                         fool_161x90cm_150dpi.png         (--seller: 0.5 cm bleed, if the printer asks)
+                                         fool_161x90cm_300dpi.png         (--seller: the same pixels doubled)
                                        every print file carries an embedded sRGB profile
-  python make.py brighten [pct]     -> final/the-fool_161x90cm_{150,300}dpi_bright<pct>.png: the seller files with
+  python make.py brighten [pct]     -> final/fool_161x90cm_{150,300}dpi_bright<pct>.png: the seller files with
                                        mid-tones lifted pct percent (default 10) for a print that comes out darker
   python make.py variant "<name>"   -> out/rail/<name>.png preview of any variant in src/rail.py VARIANTS
 
@@ -66,15 +66,15 @@ def main():
         FINAL.mkdir(exist_ok=True)
         img = render().convert("RGB")
         assert img.size == (M.W, M.H), img.size
-        img.save(FINAL / "the-fool_162x91cm_bleed_150dpi.png", dpi=(DPI, DPI), icc_profile=SRGB)
+        img.save(FINAL / "fool_162x91cm_bleed_150dpi.png", dpi=(DPI, DPI), icc_profile=SRGB)
         trim = img.crop((M.V.BLEED, M.V.BLEED, M.W - M.V.BLEED, M.H - M.V.BLEED))
-        trim.save(FINAL / "the-fool_160x89cm_150dpi.jpg", dpi=(DPI, DPI), quality=95, subsampling=0, icc_profile=SRGB)
+        trim.save(FINAL / "fool_160x89cm_150dpi.jpg", dpi=(DPI, DPI), quality=95, subsampling=0, icc_profile=SRGB)
         if "--seller" in a:
             s = crop_cm(img, 161, 90)
-            s.save(FINAL / "the-fool_161x90cm_150dpi.png", dpi=(DPI, DPI), icc_profile=SRGB)
+            s.save(FINAL / "fool_161x90cm_150dpi.png", dpi=(DPI, DPI), icc_profile=SRGB)
             # the same pixels doubled (nearest): no new detail, for a seller who asks for 300 dpi
             s.resize((s.width * 2, s.height * 2), Image.NEAREST).save(
-                FINAL / "the-fool_161x90cm_300dpi.png", dpi=(DPI * 2, DPI * 2), icc_profile=SRGB)
+                FINAL / "fool_161x90cm_300dpi.png", dpi=(DPI * 2, DPI * 2), icc_profile=SRGB)
         preview(img, FINAL / "preview.png")
         Image.MAX_IMAGE_PIXELS = None
         for f in sorted(FINAL.iterdir()):
@@ -88,8 +88,8 @@ def main():
         lut = [round(255 * (i / 255) ** e) for i in range(256)] * 3
         Image.MAX_IMAGE_PIXELS = None
         for dpi in (DPI, DPI * 2):
-            src = FINAL / f"the-fool_161x90cm_{dpi}dpi.png"
-            dst = FINAL / f"the-fool_161x90cm_{dpi}dpi_bright{pct:g}.png"
+            src = FINAL / f"fool_161x90cm_{dpi}dpi.png"
+            dst = FINAL / f"fool_161x90cm_{dpi}dpi_bright{pct:g}.png"
             Image.open(src).convert("RGB").point(lut).save(dst, dpi=(dpi, dpi), icc_profile=SRGB)
             print("wrote", dst.name, Image.open(dst).size, f"gamma {e:.4f}")
     elif cmd == "variant":
